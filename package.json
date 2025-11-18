@@ -1,0 +1,24 @@
+{
+  "name": "pruebas-unitaria",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gastonhervas901-bit/pruebas-unitaria.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gastonhervas901-bit/pruebas-unitaria/issues"
+  },
+  "homepage": "https://github.com/gastonhervas901-bit/pruebas-unitaria#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
